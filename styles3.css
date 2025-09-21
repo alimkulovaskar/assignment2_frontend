@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #ede9fe); /* синий-фиолетовый фон */
+  color: #333;
+  line-height: 1.5;
+}
+
+
+/* Header */
+header {
+  background-color: #00008B; /* navy blue */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation */
+nav {
+  background-color: #e0f0f7; /* light blue */
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 4px 8px;
+}
+
+nav ul li a:hover {
+  background-color: #00008B;
+  color: white;
+  border-radius: 4px;
+}
+
+
+
+
+
+header {
+  background: #4c1d95; /* тёмно-фиолетовый */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Таблица */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+}
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+table th {
+  background: #4c1d95;
+  color: white;
+}
+
+/* Форма */
+form label {
+  font-weight: bold;
+}
+form input, form textarea, form select, form button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  background: #4c1d95;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+form button:hover {
+  background: #6d28d9;
+}
+
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #4c1d95;
+  color: white;
+  margin-top: 20px;
+  border-radius: 0 0 10px 10px;
+}

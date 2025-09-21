@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3 - Table and Form</title>
+  <link rel="stylesheet" href="styles3.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Website</h1>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="Task1.html">task 1</a></li>
+      <li><a href="Task2.html">task 2</a></li>
+      <li><a href="Task3.html">task 3</a></li>
+      <li><a href="Task4.html">task 4</a></li>
+    </ul>
+  </nav>
+
+
+
+
+
+  <header>
+    <h1>My Timetable & Feedback</h1>
+  </header>
+
+  <main class="container">
+    <!-- Таблица -->
+    <section>
+      <h2>Weekly Timetable</h2>
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>Subject</th>
+          <th>Time</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Operating Systems</td>
+          <td>10:00</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Web Technologies</td>
+          <td>14:00</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Math for CS</td>
+          <td>16:00</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Форма -->
+<section>
+  <h2>Feedback Form</h2>
+  <form>
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="role">Role:</label><br>
+    <select id="role" name="role">
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="interests">Favorite interests:</label><br>
+    <select id="interests" name="interests">
+      <option value="sports">Sports</option>
+      <option value="music">Music</option>
+      <option value="travel">Travel</option>
+      <option value="technology">Technology</option>
+      <option value="art">Art</option>
+    </select><br><br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+
+  </main>
+
+  <footer>
+    <p>© 2025 My Website | All rights reserved</p>
+  </footer>
+</body>
+</html>

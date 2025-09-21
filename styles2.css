@@ -1,0 +1,136 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #6a11cb); /* синий + фиолетовый */
+  color: #f5f5f5;
+  min-height: 100vh;
+}
+
+
+/* Header */
+header {
+  background-color: #00008B; /* navy blue */
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation */
+nav {
+  background-color: #e0f0f7; /* light blue */
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 4px 8px;
+}
+
+nav ul li a:hover {
+  background-color: #00008B;
+  color: white;
+  border-radius: 4px;
+}
+
+
+
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #1e3c72, #6a11cb); /* синий → фиолетовый */
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  font-family: 'Merriweather', serif;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+header h1 {
+  font-size: 36px;
+}
+header p {
+  font-size: 18px;
+  margin-top: 8px;
+}
+
+/* Container */
+.container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.1); /* лёгкая прозрачность */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Intro section */
+.intro {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.intro img {
+  max-width: 220px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  margin-bottom: 15px;
+}
+.intro p {
+  font-size: 16px;
+  color: #e0e0ff; /* светло-сиреневый текст */
+}
+
+/* Lists */
+ul, ol {
+  margin: 15px 0 20px 20px;
+}
+h2 {
+  font-family: 'Merriweather', serif;
+  margin-bottom: 8px;
+  color: #c084fc; /* сиреневый заголовок */
+}
+
+/* Button */
+.btn-container {
+  text-align: center;
+  margin: 20px 0;
+}
+.btn {
+  background: linear-gradient(90deg, #1e3c72, #6a11cb); /* синий → фиолетовый */
+  color: white;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+.btn:hover {
+  background: linear-gradient(90deg, #2a5298, #8e2de2); /* более яркий при наведении */
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 12px;
+  background: linear-gradient(90deg, #1e3c72, #6a11cb);
+  color: white;
+  font-size: 14px;
+  margin-top: 30px;
+  border-top: 2px solid rgba(255,255,255,0.2);
+}
